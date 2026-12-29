@@ -13,13 +13,13 @@ const Hero = () => {
     setIsLoaded(true);
   }, []);
 
-    const handleNavClick = (e, id) => {
-      e.preventDefault();
-      const element = document.querySelector(id);
-      if (element) {
-        element.scrollIntoView({ behavior: "smooth" });
-      }
-    };
+  const handleNavClick = (e, id) => {
+    e.preventDefault();
+    const element = document.querySelector(id);
+    if (element) {
+      element.scrollIntoView({ behavior: "smooth" });
+    }
+  };
 
   const roles = [
     "Fullstack Developer",
