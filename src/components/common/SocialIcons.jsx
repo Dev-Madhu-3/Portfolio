@@ -19,7 +19,7 @@ const SocialIcons = ({ className = "", size = "text-2xl" }) => {
     {
       name: "LinkedIn",
       icon: <FaLinkedin />,
-      href: "www.linkedin.com/in/madhu-uppala",
+      href: "https://linkedin.com/in/madhu-uppala",
       color: "hover:text-blue-400",
     },
     // {
